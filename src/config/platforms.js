@@ -170,6 +170,7 @@ export const PLATFORMS = {
             stream: "17YbSisH",
             offer: 26,
           },
+          { label: "Wi-fi A9", stream: "npi7oEGu", offer: 8 },
         ],
       },
     ],
