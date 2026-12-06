@@ -125,7 +125,7 @@ export const PLATFORMS = {
             offer: 259,
           },
           // { label: "Skeleton soat", stream: "UNStErBm", offer: 262 },
-          // { label: "Deyl Karnegi 4 ta qism", stream: "4EJKKR5y", offer: 60 },
+          { label: "Deyl Karnegi 4 ta qism", stream: "4EJKKR5y", offer: 60 },
           { label: "Harvard Metodi 109", stream: "lKzRzx17", offer: 289 },
           // {
           //   label: "6talik nabor",
