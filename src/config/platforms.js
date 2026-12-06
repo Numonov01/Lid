@@ -72,6 +72,7 @@ export const PLATFORMS = {
           { label: "13 atir", stream: "5j3ABWTA", offer: 326 },
           { label: "Bioaqua guruch nabor", stream: "Ji1owN1U", offer: 103 },
           { label: "Harvard", stream: "waXeS7Kw", offer: 328 },
+          { label: "Madagaskar", stream: "fruQiVJR", offer: 380 },
         ],
       },
       {
