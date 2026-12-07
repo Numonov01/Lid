@@ -193,6 +193,7 @@ export const PLATFORMS = {
           { label: "bulgari", stream: "5NBPd", offer: 4322 },
           { label: "Mousuf", stream: "MeYd1", offer: 1707 },
           { label: "Bir qoshiq", stream: "jgatq", offer: 4472 },
+          { label: "Archa chiroq", stream: "RVgTq", offer: 4364 },
         ],
       },
     ],
