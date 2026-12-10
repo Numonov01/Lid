@@ -173,6 +173,7 @@ export const PLATFORMS = {
           },
           { label: "Wi-fi A9", stream: "npi7oEGu", offer: 8 },
           { label: "Tungi led", stream: "KlD25zXq", offer: 335 },
+          { label: "Zbor", stream: "BPQRftYf", offer: 191 },
         ],
       },
     ],
