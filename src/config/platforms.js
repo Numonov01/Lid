@@ -73,6 +73,7 @@ export const PLATFORMS = {
           { label: "Bioaqua guruch nabor", stream: "Ji1owN1U", offer: 103 },
           { label: "Harvard", stream: "waXeS7Kw", offer: 328 },
           { label: "Madagaskar", stream: "fruQiVJR", offer: 380 },
+          { label: "Wi-Fi a9 Kamera", stream: "qPH4Lf4k", offer: 150 },
         ],
       },
       {
