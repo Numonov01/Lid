@@ -199,6 +199,7 @@ export const PLATFORMS = {
           { label: "Archa chiroq", stream: "RVgTq", offer: 4364 },
           { label: "Qashqirlar", stream: "5W9qW", offer: 4303 },
           { label: "Bir qoshiq", stream: "rcNiT", offer: 4631 },
+          { label: "Chumoli dori", stream: "7qi2G", offer: 2983 },
         ],
       },
     ],
