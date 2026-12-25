@@ -202,6 +202,7 @@ export const PLATFORMS = {
           { label: "Chumoli dori", stream: "7qi2G", offer: 2983 },
           { label: "Now atir", stream: "TdWQq", offer: 2780 },
           { label: "Ramsh alhind", stream: "smGkX", offer: 1189 },
+          { label: "Sevaverek ", stream: "Hqxoq", offer: 4313 },
         ],
       },
     ],
